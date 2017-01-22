@@ -1,6 +1,6 @@
 **Uploads export to S3 and ES:**
 
-POST /:stream/export?from=:from&to=:to`
+POST /:stream/export?from=:from&to=:to
 
 Request:
 
