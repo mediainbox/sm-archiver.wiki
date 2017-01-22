@@ -10,7 +10,10 @@ curl -X POST "https://c3-logger-archiver-01.mediainbox.net/cadena3.mp3/export?fr
 Response:
 ```json
 {
-	"filename": "cadena3.mp3-1485115103061.mp3"
+	"id": 1485125978642,
+	"format": "mp3",
+	"to": "1485112363001",
+	"from": "1485112298677"
 }
 ```
 
