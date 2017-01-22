@@ -29,10 +29,9 @@ curl -X GET "https://c3-logger-archiver-01.mediainbox.net/cadena3.mp3/export?fro
 GET /:stream/export/:id
 
 Request:
-´´´bash
+```bash
 curl -X GET https://c3-logger-archiver-01.mediainbox.net/cadena3.mp3/export/1485115103061 -o file.mp3
-´´´
-
+```
 ## Removes export from S3 and ES
 
 DELETE /:stream/export/:id
