@@ -1,4 +1,4 @@
-**Uploads export to S3 and ES:**
+## Uploads export to S3 and ES:
 
 POST /:stream/export?from=:from&to=:to
 
@@ -14,7 +14,7 @@ Response:
 }
 ```
 
-**Download export to browser:**
+## Download export to browser:
 
 GET /:stream/export?from=:from&to=:to
 
@@ -24,17 +24,17 @@ Request:
 curl -X GET "https://c3-logger-archiver-01.mediainbox.net/cadena3.mp3/export?from=1485112298677&to=1485112363001"
 ```
 
-**Returns export from S3**
+## Returns export from S3
 
 GET /:stream/export/:id Returns export from S3
 
 Request:
 
-**Removes export from S3 and ES**
+## Removes export from S3 and ES
 
 DELETE /:stream/export/:id
 
-**Returns all exports from ES**
+## Returns all exports from ES
 
 GET /:stream/exports 
 
@@ -53,6 +53,6 @@ Response:
 	"from": "1485112298677"
 }]
 ```
-**Returns all exports from ES between :from and :to**
+## Returns all exports from ES between :from and :to
 
 GET /:stream/exports?from=:from&to=:to
