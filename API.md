@@ -26,9 +26,12 @@ curl -X GET "https://c3-logger-archiver-01.mediainbox.net/cadena3.mp3/export?fro
 
 ## Returns export from S3
 
-GET /:stream/export/:id Returns export from S3
+GET /:stream/export/:id
 
 Request:
+´´´bash
+curl -X GET https://c3-logger-archiver-01.mediainbox.net/cadena3.mp3/export/1485115103061 -o file.mp3
+´´´
 
 ## Removes export from S3 and ES
 
