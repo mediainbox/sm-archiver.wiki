@@ -39,6 +39,16 @@ curl -X GET "https://c3-logger-archiver-01.mediainbox.net/cadena3.mp3/export/148
 
 DELETE /:stream/export/:id
 
+Request:
+```bash
+curl -X DELETE https://c3-logger-archiver-01.mediainbox.net/cadena3.mp3/export/1485115103061
+```
+
+Response:
+```json
+{"message":"ok"}
+```
+
 ## Returns all exports from ES
 
 GET /:stream/exports 
@@ -48,12 +58,17 @@ Request:
 ```bash
 curl -X GET https://c3-logger-archiver-01.mediainbox.net/cadena3.mp3/exports
 ```
+
 Response:
 ```json
 [{
-	"id": 1485115103061,
+	"id": 1485125876017,
 	"format": "mp3",
-	"filename": "cadena3.mp3-1485115103061.mp3",
+	"to": "1485112363001",
+	"from": "1485112298677"
+}, {
+	"id": 1485125978642,
+	"format": "mp3",
 	"to": "1485112363001",
 	"from": "1485112298677"
 }]
