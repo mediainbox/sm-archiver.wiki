@@ -73,6 +73,6 @@ Response:
 	"from": "1485112298677"
 }]
 ```
-## Returns all exports from ES between :from and :to
+## Returns all exports from ES between :from and :to (filtra usando el ID que es la fecha de creación en "timestamp en ms")
 
 GET /:stream/exports?from=:from&to=:to
